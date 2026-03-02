@@ -1,0 +1,7 @@
+{
+  "mic_device": 2,
+  "cable_device": 1,
+  "auto_detect": true,
+  "mic_level": 60,
+  "cable_level": 40
+}

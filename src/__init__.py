@@ -1,0 +1,1 @@
+# Пакет meeting_assistant 
