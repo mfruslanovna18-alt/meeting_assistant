@@ -15,7 +15,7 @@
 ## Установка 
   
 # Клонировать репозиторий
-git clone https://github.com/yourusername/meeting_assistant.git
+git clone https://github.com/mfruslanovna18-alt/meeting_assistant.git
 cd meeting_assistant
 
 # Создать виртуальное окружение
@@ -28,6 +28,4 @@ venv\Scripts\activate
 pip install -r requirements.txt
 
 # Установить Ollama (отдельно)
-# https://ollama.ai/
 ollama pull gemma3:27b
-``` 
